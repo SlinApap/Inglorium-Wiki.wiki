@@ -2,6 +2,8 @@
 
 Les fragments de mémoire sont une section disponible dans l'onglet FTB quest disponible en haut un gauche de l'inventaire.
 
+![image](https://github.com/user-attachments/assets/66fc8fb1-0da2-43f0-99c4-e928a8d7aec1)
+
 Chaque fragment s'obtient en se rendant à des endroits clé de l'histoire vous permettant de débloquer les "souvenirs" de l'endroit et donc d'en savoir à chaque fois un peu plus.
 
 Pour voir ces souvenir il vous suffit de cliquer sur le fragment que vous venez de découvrir, dans sa description vous y verrai alors les rémanences de l'endroit !
