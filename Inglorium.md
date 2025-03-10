@@ -9,3 +9,11 @@ Chaque fragment s'obtient en se rendant à des endroits clé de l'histoire vous 
 Pour voir ces souvenir il vous suffit de cliquer sur le fragment que vous venez de découvrir, dans sa description vous y verrai alors les rémanences de l'endroit !
 
 Les fragments de mémoire sont le moyen principal d'en apprendre plus sur l'histoire et sont le fil directeur de cette dernière, il est donc important pour vous de jouer autour si vous souhaitez vouloir comprendre l'histoire dans sa globalité !
+
+# Classes
+
+Les classes sont aussi très importantes dans le gameplay du modpack puisqu'elles interagissent directement avec les quêtes de Faction.
+
+![image](https://github.com/user-attachments/assets/66de3336-7b2c-4069-b95e-4aa328e9a026)
+
+Durant cette survie vous ne serez pas capable de créer de livre de compétence, en revanche
