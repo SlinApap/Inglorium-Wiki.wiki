@@ -35,4 +35,14 @@ Durant votre aventure vous rencontrerez de nombreuses structure qui ont été co
 
 Si jamais dans votre aventure vous parvenez quand même à détériorer certaines de ces constructions merci de bien vouloir contacter un administrateur afin que le problème soit réglé au plus vite !
 
-# Saison
+# Arbre de compétence
+
+Afin de vous définir encore plus, vous aurez à disposition un **arbre de compétence** qui vous permettra d'orienter encore plus votre classe, impactant directement votre façon de jouer.
+
+Au commencement vous aurez le choix entre 4 "racines" pour vous orienter sur une voie de **Survie**, de **Combat**, de **Pouvoir** ou de **Discrétion** vous augmentant ainsi drastiquement certaines statistiques. Une fois l'une des 4 racines sélectionnée, les 3 autres ne seront plus accessible directement.
+
+Ensuite vous pourrez continuez l'arbre depuis la racine que vous avez choisi, ce qui vous donnera aussi certaines augmentations, cette fois plus légères.
+
+Notez que vos choix sont indélébile, ils ne peuvent pas être modifié, en revanche lorsque vous vous rapprochez de la fin d'un arbre, une connexion vous permettra de passer à l'arbre voisin.
+
+![image](https://github.com/user-attachments/assets/1592e2b6-c987-4ba7-a4ed-d1744591b0dd)
