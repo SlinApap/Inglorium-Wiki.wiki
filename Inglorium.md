@@ -35,6 +35,8 @@ Durant votre aventure vous rencontrerez de nombreuses structure qui ont été co
 
 Si jamais dans votre aventure vous parvenez quand même à détériorer certaines de ces constructions merci de bien vouloir contacter un administrateur afin que le problème soit réglé au plus vite !
 
+![image](https://github.com/user-attachments/assets/5ff3063c-43ac-4417-8be8-9e8156d8922f)
+
 # Arbre de compétence
 
 Afin de vous définir encore plus, vous aurez à disposition un **arbre de compétence** qui vous permettra d'orienter encore plus votre classe, impactant directement votre façon de jouer.
