@@ -50,3 +50,11 @@ Ensuite vous pourrez continuez l'arbre depuis la racine que vous avez choisi, ce
 Notez que vos choix sont indélébile, ils ne peuvent pas être modifié, en revanche lorsque vous vous rapprochez de la fin d'un arbre, une connexion vous permettra de passer à l'arbre voisin.
 
 ![image](https://github.com/user-attachments/assets/1592e2b6-c987-4ba7-a4ed-d1744591b0dd)
+
+Compte tenu de la difficulté d'équilibrage que représente l'arbre de compétence, il n'est pas impossible que certaines des augmentations se voient être modifiées au cours de la saison
+
+# Saison ?
+
+En effet, vous avez surement déjà vu ce terme employé lorsque l'on parle du serveur sans en comprendre le sens ...
+
+Le serveur 
