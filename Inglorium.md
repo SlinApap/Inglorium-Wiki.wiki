@@ -26,6 +26,8 @@ Il sera possible pour vous de compléter des quêtes tout au long de votre avent
 En revanche, vos choix ont des conséquences, et votre Réputation en est le témoin:
 Chaque fois que vous terminerez une quête d'une des factions vous recevrez des points de Réputation pour cette dernière, ces points vous permettrons de gagner des récompenses différente en fonction du côté que vous avez choisi.
 
+![image](https://github.com/user-attachments/assets/fb726d05-726e-4f7b-838f-bb1966f87c3e)
+
 En plus des point de Réputation que vous gagnez, vous ferez gagner des points de réputation globaux à la faction pour laquelle vous venez de réaliser votre quête. Ces points sont des points que l'ont pourrait appelé des points de "communauté" puisqu'il sont tous regrouper dans un seul et même score, voyez ce score comme un moyen de quantifier le dévouement que les joueurs ont envers une des factions, et surtout laquelle reçoit le plus d'aide...
 En effet, parfois dans l'aventure les points globaux des deux camps seront comparé et la carte sera directement impacté par la faction qui a reçu le plus d'aide, et donc impacté par vos décisions.
 
