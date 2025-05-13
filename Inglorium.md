@@ -81,11 +81,8 @@ Même si cela devrait être rare, il est possible que l'attente prenne plusieurs
 Pour cette section, je vais me permettre de briser le semblant de quatrième mur, pour vous dire merci:
 
 **Merci** de donner de la force de près ou de loin au projet
-
 **Merci** pour les mots de soutien parfois dit au cours de certaines discussion
-
 **Merci** d'avoir su patienter, _même si certains ont eu parfois un peu de mal x)_
-
 **Merci** de prendre de votre temps
 Et surtout, **MERCI** de me permettre de me rapprocher, chaque jour un peu plus, de mon plus grand rêve :)
 
