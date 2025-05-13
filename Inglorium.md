@@ -73,3 +73,5 @@ Si vous rencontrez un problème au court de votre aventure vous aurez la possibi
 Même si cela devrait être rare, il est possible que l'attente prenne plusieurs minute, alors soyez patient et éviter de spam la commande dans le chat.
 
 # Heures Mortes
+
+Les heures mortes sont un principe assez simple, entre 1h et 10h il ne sera pas possible de se connecter au serveur. Cette fonctionnalité est présente pour limiter les disparités entre les joueurs qui peuvent jouer pendant la nuit et les joueurs qui ne le peuvent.
