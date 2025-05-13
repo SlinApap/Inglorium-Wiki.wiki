@@ -69,4 +69,7 @@ Restez à l'affut des crânes des autres joueurs se trouvant à côté de leurs 
 # Aide 
 
 Si vous rencontrez un problème au court de votre aventure vous aurez la possibilité d'effectuer la commande /nils qui permettra de me prévenir en jeu que vous avez besoin d'aide, une fois la commande effectuée, restez à proximité et attendez l'arrivée de l'admin.
+
 Même si cela devrait être rare, il est possible que l'attente prenne plusieurs minute, alors soyez patient et éviter de spam la commande dans le chat.
+
+# Heures Mortes
