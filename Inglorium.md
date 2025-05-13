@@ -62,5 +62,11 @@ Si 2 joueurs sont hostile alors ils pourront normalement s'infliger des dégâts
 
 L'intérêt de cette fonctionnalité est de pouvoir créer des groupes sans se soucier de se gêner tout en laissant la possibilité d'affronter vos amis >:)
 
+Restez à l'affut des crânes des autres joueurs se trouvant à côté de leurs pseudo qui indique qu'ils sont hostiles !
+
+![image](https://github.com/user-attachments/assets/b3e28439-c13d-457c-9ca1-ff9e9bd13f67)
+
 # Aide 
 
+Si vous rencontrez un problème au court de votre aventure vous aurez la possibilité d'effectuer la commande /nils qui permettra de me prévenir en jeu que vous avez besoin d'aide, une fois la commande effectuée, restez à proximité et attendez l'arrivée de l'admin.
+Même si cela devrait être rare, il est possible que l'attente prenne plusieurs minute, alors soyez patient et éviter de spam la commande dans le chat.
