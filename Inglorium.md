@@ -53,8 +53,14 @@ Notez que vos choix sont indélébile, ils ne peuvent pas être modifié, en rev
 
 Compte tenu de la difficulté d'équilibrage que représente l'arbre de compétence, il n'est pas impossible que certaines des augmentations se voient être modifiées au cours de la saison, notamment au niveau des interactions entre les joueurs.
 
-# Saison ?
+# Système d'hostilité
 
-En effet, vous avez surement déjà vu ce terme employé lorsque l'on parle du serveur sans en comprendre le sens ...
+Afin de contrôler les actions entre les joueurs plus facilement, vous aurez la capacité de changer votre "état de combat" pouvant alterner entre passif et hostile.
+Si 2 joueurs sont passif alors ils ne peuvent pas s'infliger de dégât
+Si 1 joueur est passif et 1 joueur hostile alors ils ne peuvent pas s'infliger de dégât
+Si 2 joueurs sont hostile alors ils pourront normalement s'infliger des dégâts
 
-Le serveur 
+L'intérêt de cette fonctionnalité est de pouvoir créer des groupes sans se soucier de se gêner tout en laissant la possibilité d'affronter vos amis >:)
+
+# Aide 
+
