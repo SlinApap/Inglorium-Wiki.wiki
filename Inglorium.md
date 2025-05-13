@@ -66,12 +66,24 @@ Restez à l'affut des crânes des autres joueurs se trouvant à côté de leurs 
 
 ![image](https://github.com/user-attachments/assets/b3e28439-c13d-457c-9ca1-ff9e9bd13f67)
 
+# Heures Mortes
+
+Les heures mortes sont un principe assez simple, entre 1h et 10h il ne sera pas possible de se connecter au serveur. Cette fonctionnalité est présente pour limiter les disparités entre les joueurs qui peuvent jouer pendant la nuit et les joueurs qui ne le peuvent.
+
 # Aide 
 
 Si vous rencontrez un problème au court de votre aventure vous aurez la possibilité d'effectuer la commande /nils qui permettra de me prévenir en jeu que vous avez besoin d'aide, une fois la commande effectuée, restez à proximité et attendez l'arrivée de l'admin.
 
 Même si cela devrait être rare, il est possible que l'attente prenne plusieurs minute, alors soyez patient et éviter de spam la commande dans le chat.
 
-# Heures Mortes
+# Merci
 
-Les heures mortes sont un principe assez simple, entre 1h et 10h il ne sera pas possible de se connecter au serveur. Cette fonctionnalité est présente pour limiter les disparités entre les joueurs qui peuvent jouer pendant la nuit et les joueurs qui ne le peuvent.
+Pour cette section, je vais me permettre de briser le semblant de quatrième mur, pour vous dire merci:
+
+**Merci** de donner de la force de près ou de loin au projet
+**Merci** pour les mots de soutien parfois dit au cours de certaines discussion
+**Merci** d'avoir su patienter, _même si certains ont eu parfois un peu de mal x)_
+**Merci** de prendre de votre temps
+Et surtout, **MERCI** de me permettre de me rapprocher, chaque jour un peu plus, de mon plus grand rêve :)
+
+Même si il est pensé pour l'être et même si je l'espère de tout coeur, je reste dans l'incapacité la plus totale de vous dire si ce serveur réussira à perdurer dans le temps et si ce n'est malheureusement pas le cas, ne vous en voulez pas : la fin d'une aventure marque toujours le début d'une nouvelle ;)
