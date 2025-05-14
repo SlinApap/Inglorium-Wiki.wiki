@@ -57,7 +57,7 @@ Compte tenu de la difficulté d'équilibrage que représente l'arbre de compéte
 
 Afin de contrôler les actions entre les joueurs plus facilement, vous aurez la capacité de changer votre "état de combat" pouvant alterner entre passif et hostile.
 Si 2 joueurs sont passif alors ils ne peuvent pas s'infliger de dégât
-Si 1 joueur est passif et 1 joueur hostile alors ils ne peuvent pas s'infliger de dégât
+Si 1 joueur est passif et 1 joueur hostile alors ils pourront normalement s'infliger des dégâts
 Si 2 joueurs sont hostile alors ils pourront normalement s'infliger des dégâts
 
 L'intérêt de cette fonctionnalité est de pouvoir créer des groupes sans se soucier de se gêner tout en laissant la possibilité d'affronter vos amis >:)
@@ -65,6 +65,21 @@ L'intérêt de cette fonctionnalité est de pouvoir créer des groupes sans se s
 Restez à l'affut des crânes des autres joueurs se trouvant à côté de leurs pseudo qui indique qu'ils sont hostiles !
 
 ![image](https://github.com/user-attachments/assets/b3e28439-c13d-457c-9ca1-ff9e9bd13f67)
+
+# Role Play
+
+# Demande de changements
+
+Vous trouverez sur le discord, un salon qui a pour nom "Demande de Changement" qui vous permettra de réaliser des postes.
+
+![image](https://github.com/user-attachments/assets/8f66014c-12cf-4efb-ab95-9d810ed4b9b0)
+
+Ces postes vous permettent de directement interagir et impacter le serveur, et pour ce faire vous disposer de 3 tags que vous pouvez affilier à ces postes, 
+"Bugs" pour signaler un sérieux problème, 
+"Ajouts" pour proposer des ajouts ou des modifications intéressantes,
+et enfin "Demande" pour éclaircir certains sujet qui n'ont pas été abordé dans le wiki
+
+Lorsque votre poste est publié le reste de la communauté pourra réagir pour montrer son accord avec ce dernier, ou non. Plus vous avez de réactions plus votre poste a de l'impact dans les décisions prises pour le serveur !
 
 # Heures Mortes
 
