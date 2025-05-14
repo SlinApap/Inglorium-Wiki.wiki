@@ -71,6 +71,11 @@ Restez à l'affut des crânes des autres joueurs se trouvant à côté de leurs 
 
 # Role Play
 
+**Cette section se veut plus à titre de conseil:**
+Il est fortement recommandé, pour l'immersion de l'aventure, de se prêté à un peu de role play, jouer le jeu et amusé vous : Battez vous seul, ou en équipe, soyez diplomatique ou discret, créez des alliances ou trahissez les tous, **le choix est votre !**
+
+D'ailleurs vous pouvez aussi utilisez le chat de proximité à son plein potentiel pour renforcer encore plus la complexité de votre aventure
+
 # Demande de changements
 
 Vous trouverez sur le discord, un salon qui a pour nom "Demande de Changement" qui vous permettra de réaliser des postes.
