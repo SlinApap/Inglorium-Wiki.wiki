@@ -59,9 +59,9 @@ Compte tenu de la difficulté d'équilibrage que représente l'arbre de compéte
 # Système d'hostilité
 
 Afin de contrôler les actions entre les joueurs plus facilement, vous aurez la capacité de changer votre "état de combat" pouvant alterner entre passif et hostile.
-> Si 2 joueurs sont passif alors ils ne peuvent pas s'infliger de dégât
-> Si 1 joueur est passif et 1 joueur hostile alors ils pourront normalement s'infliger des dégâts
-> Si 2 joueurs sont hostile alors ils pourront normalement s'infliger des dégâts
+* Si 2 joueurs sont passif alors ils ne peuvent pas s'infliger de dégât
+* Si 1 joueur est passif et 1 joueur hostile alors ils pourront normalement s'infliger des dégâts
+* Si 2 joueurs sont hostile alors ils pourront normalement s'infliger des dégâts
 
 L'intérêt de cette fonctionnalité est de pouvoir créer des groupes sans se soucier de se gêner tout en laissant la possibilité d'affronter vos amis >:)
 
