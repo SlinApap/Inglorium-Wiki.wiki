@@ -1,3 +1,5 @@
+
+***
 # Fragments de mémoire
 
 Les fragments de mémoire sont une section disponible dans l'onglet FTB quest disponible en haut un gauche de l'inventaire.
@@ -57,9 +59,9 @@ Compte tenu de la difficulté d'équilibrage que représente l'arbre de compéte
 # Système d'hostilité
 
 Afin de contrôler les actions entre les joueurs plus facilement, vous aurez la capacité de changer votre "état de combat" pouvant alterner entre passif et hostile.
-Si 2 joueurs sont passif alors ils ne peuvent pas s'infliger de dégât
-Si 1 joueur est passif et 1 joueur hostile alors ils pourront normalement s'infliger des dégâts
-Si 2 joueurs sont hostile alors ils pourront normalement s'infliger des dégâts
+> Si 2 joueurs sont passif alors ils ne peuvent pas s'infliger de dégât
+> Si 1 joueur est passif et 1 joueur hostile alors ils pourront normalement s'infliger des dégâts
+> Si 2 joueurs sont hostile alors ils pourront normalement s'infliger des dégâts
 
 L'intérêt de cette fonctionnalité est de pouvoir créer des groupes sans se soucier de se gêner tout en laissant la possibilité d'affronter vos amis >:)
 
@@ -103,3 +105,4 @@ Pour cette section, je vais me permettre de briser le semblant de quatrième mur
 Et surtout, **MERCI** de me permettre de me rapprocher, chaque jour un peu plus, de mon plus grand rêve :)
 
 Même si il est pensé pour l'être et même si je l'espère de tout coeur, je reste dans l'incapacité la plus totale de vous dire si ce serveur réussira à perdurer dans le temps et si ce n'est malheureusement pas le cas, ne vous en voulez pas : la fin d'une aventure marque toujours le début d'une nouvelle ;)
+***
