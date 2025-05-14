@@ -78,9 +78,9 @@ Vous trouverez sur le discord, un salon qui a pour nom "Demande de Changement" q
 ![image](https://github.com/user-attachments/assets/8f66014c-12cf-4efb-ab95-9d810ed4b9b0)
 
 Ces postes vous permettent de directement interagir et impacter le serveur, et pour ce faire vous disposer de 3 tags que vous pouvez affilier à ces postes, 
-"Bugs" pour signaler un sérieux problème, 
-"Ajouts" pour proposer des ajouts ou des modifications intéressantes,
-et enfin "Demande" pour éclaircir certains sujet qui n'ont pas été abordé dans le wiki
+* "Bugs" pour signaler un sérieux problème, 
+* "Ajouts" pour proposer des ajouts ou des modifications intéressantes,
+* et enfin "Demande" pour éclaircir certains sujet qui n'ont pas été abordé dans le wiki
 
 Lorsque votre poste est publié le reste de la communauté pourra réagir pour montrer son accord avec ce dernier, ou non. Plus vous avez de réactions plus votre poste a de l'impact dans les décisions prises pour le serveur !
 
