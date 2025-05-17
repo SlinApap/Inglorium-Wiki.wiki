@@ -2,7 +2,7 @@
 ***
 # Fragments de mémoire
 
-Les fragments de mémoire sont une section disponible dans l'onglet FTB quest disponible en haut un gauche de l'inventaire.
+Les fragments de mémoire sont une section disponible dans l'onglet FTB quest disponible en haut à gauche de l'inventaire.
 
 ![image](https://github.com/user-attachments/assets/66fc8fb1-0da2-43f0-99c4-e928a8d7aec1)
 
