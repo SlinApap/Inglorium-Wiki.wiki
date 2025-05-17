@@ -16,6 +16,8 @@ Les fragments de mémoire sont le moyen principal d'en apprendre plus sur l'hist
 
 Les classes sont aussi très importantes dans le gameplay du modpack puisqu'elles interagissent directement avec les quêtes de Faction.
 
+Ces dernières vous permettront de devenir la personne que vous voulez: du tank au soigneur en passant par l'archer le mage ou encore l'assassin vous aurez le choix, et ne vous leurrez pas, il y'a bien plus que 6 classes possible, simplement elle peuvent toutes être regroupées dans 6 catégorie alors ainsi soit il !
+
 ![image](https://github.com/user-attachments/assets/66de3336-7b2c-4069-b95e-4aa328e9a026)
 
 Durant cette survie vous ne serez pas capable de créer de livre de compétence, en revanche vous les gagnerez via des quêtes disponible dans les différentes section possible.
