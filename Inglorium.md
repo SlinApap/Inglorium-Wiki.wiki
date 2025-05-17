@@ -109,5 +109,5 @@ Pour cette section, je vais me permettre de briser le semblant de quatrième mur
 * **Merci** de prendre de votre temps
 * Et surtout, **MERCI** de me permettre de me rapprocher, chaque jour un peu plus, de mon plus grand rêve :)
 
-Même si il est pensé pour l'être et même si je l'espère de tout coeur, je reste dans l'incapacité la plus totale de vous dire si ce serveur réussira à perdurer dans le temps et si ce n'est malheureusement pas le cas, ne vous en voulez pas : la fin d'une aventure marque toujours le début d'une nouvelle ;)
+Même si il est pensé pour l'être et même si je l'espère de tout coeur, je reste dans l'incapacité la plus totale de vous dire si ce serveur réussira à perdurer dans le temps et si ce n'est malheureusement pas le cas, ne vous en voulez pas : la fin d'une aventure marque toujours le début d'une nouvelle, après tout ... tout n'est qu'une question de temps ;)
 ***
