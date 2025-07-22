@@ -25,3 +25,9 @@ A présent cliquez sur l'instance qui vient d'être créé dans la barre gauche 
 Conseil: Gardez ce nombre entre 6000 et 10000, si vous visez trop bas le jeu n'aura pas assez de ressource pour tourner, et plus de 10000 est inutile, dans tous les cas **n'allouez jamais l'entièreté de votre RAM disponible !!!**
 
 ## Etape 3
+
+Maintenant, fermez cette fenêtre puis cliqué sur les trois points en haut à droite de la page de l'instance puis cliquez sur "Open Folder", vous n'avez plus qu'a y glisser le deuxième fichier qui se trouvait dans le dossier d'installation du serveur et vous devriez obtenir ceci : 
+
+<img width="623" height="197" alt="image" src="https://github.com/user-attachments/assets/bb637baa-710a-400a-9acb-84fc79cfeaf8" />
+
+Une fois cela fait, vous pouvez prendre une pause bien mériter ainsi que vous féliciter car vous venez d'installer Inglorium, il ne vous reste plus qu'a cliquer sur le bouton "Jouer" et à ajouter le serveur qui a pour **ip : inglorium.boxtoplay.com** !!!
