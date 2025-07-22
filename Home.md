@@ -1,1 +1,1 @@
-Welcome to the Inglorium-Wiki wiki!
+Welcome to the Inglorium wiki!
