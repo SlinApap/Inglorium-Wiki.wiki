@@ -22,6 +22,8 @@ Cela vous créera une instance dans l'application Modrinth qui vous permettra de
 
 A présent cliquez sur l'instance qui vient d'être créé dans la barre gauche de Modrinth puis cliquez sur l'engrenage en haut à droite, allez dans l'onglet "Java and memory" et cochez la case "Custom memory allocation" puis sélectionnez le nombre à droite et entrez un nombre en fonction de la quantité de Mémoire vive (RAM) que vous possédez.
 
+<img width="834" height="603" alt="image" src="https://github.com/user-attachments/assets/b4f7a366-e151-4aee-ae1d-8bcf249d849c" />
+
 Conseil: Gardez ce nombre entre 6000 et 10000, si vous visez trop bas le jeu n'aura pas assez de ressource pour tourner, et plus de 10000 est inutile, dans tous les cas **n'allouez jamais l'entièreté de votre RAM disponible !!!**
 
 ## Etape 3
