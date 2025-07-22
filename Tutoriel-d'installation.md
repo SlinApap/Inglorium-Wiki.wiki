@@ -2,6 +2,7 @@
 
 /!\ ATTENTION /!\
 Avant de procéder à l'installation vous aurez IMPERATIVEMENT besoin d'installer le launcher [Modrinth](https://modrinth.com) et de vous y connecter avec votre compte Minecraft afin de pouvoir suivre ce tutoriel sans accrocs !
+
 /!\ ATTENTION /!\
 
 ## Etape 1
