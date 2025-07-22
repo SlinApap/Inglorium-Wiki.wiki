@@ -16,7 +16,7 @@ Les fragments de mémoire sont le moyen principal d'en apprendre plus sur l'hist
 
 Les classes sont aussi très importantes dans le gameplay du modpack puisqu'elles interagissent directement avec les quêtes de Faction.
 
-Ces dernières vous permettront de devenir la personne que vous voulez: du tank au soigneur en passant par l'archer le mage ou encore l'assassin vous aurez le choix, et ne vous leurrez pas, il y'a bien plus que 6 classes possible, simplement elle peuvent toutes être regroupées dans 6 catégorie alors ainsi soit il !
+Ces dernières vous permettront de devenir la personne que vous voulez: du tank au soigneur en passant par l'archer, le mage ou encore l'assassin vous aurez le choix, et ne vous leurrez pas, il y'a bien plus que 6 classes possible, simplement elle peuvent toutes être regroupées dans 6 catégorie alors ainsi soit il !
 
 ![image](https://github.com/user-attachments/assets/66de3336-7b2c-4069-b95e-4aa328e9a026)
 
@@ -38,7 +38,7 @@ En effet, parfois dans l'aventure les points globaux des deux camps seront compa
 
 # Structure
 
-Durant votre aventure vous rencontrerez de nombreuses structure qui ont été construite pour l'occasion, ces structures sont souvent extrêmement important pour l'histoire ou pour l'immersion il est donc normal qu'elles soient protégées, ne soyez donc pas surpris si vous ne pouvez pas être libre comme l'air dans certaines grandes structures comme les villes. 
+Durant votre aventure vous rencontrerez de nombreuses structure qui ont été construite pour l'occasion, ces structures sont souvent extrêmement importantes pour l'histoire ou pour l'immersion, il est donc normal qu'elles soient protégées, ne soyez donc pas surpris si vous ne pouvez pas être libre comme l'air dans certaines grandes structures comme les villes. 
 
 Si jamais dans votre aventure vous parvenez quand même à détériorer certaines de ces constructions merci de bien vouloir contacter un administrateur afin que le problème soit réglé au plus vite !
 
