@@ -10,7 +10,7 @@
 
 Tout d'abord vous devrez télécharger ce fichier via le lien ci dessous
 
-lien : 
+lien : https://app.mediafire.com/folder/4brpzp2lpysiy/IngloriumModpack
 
 Une fois cela fait ouvrez le dossier et double cliquer sur le fichier .mrpack (celui avec l'icone verte)
 
